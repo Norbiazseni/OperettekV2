@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36121.58 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "core", "Operett\core.csproj", "{9E7D16B6-DDA3-4284-8053-8F5DE0C65E46}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "gui", "gui\gui.csproj", "{7E6343C8-FB56-4029-9E81-A601BEF16EFA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "console", "ConsoleApp1\console.csproj", "{6EA4A4D2-E6E5-4BAC-BE64-B7404E45A583}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9E7D16B6-DDA3-4284-8053-8F5DE0C65E46}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9E7D16B6-DDA3-4284-8053-8F5DE0C65E46}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9E7D16B6-DDA3-4284-8053-8F5DE0C65E46}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9E7D16B6-DDA3-4284-8053-8F5DE0C65E46}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7E6343C8-FB56-4029-9E81-A601BEF16EFA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7E6343C8-FB56-4029-9E81-A601BEF16EFA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7E6343C8-FB56-4029-9E81-A601BEF16EFA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7E6343C8-FB56-4029-9E81-A601BEF16EFA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6EA4A4D2-E6E5-4BAC-BE64-B7404E45A583}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6EA4A4D2-E6E5-4BAC-BE64-B7404E45A583}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6EA4A4D2-E6E5-4BAC-BE64-B7404E45A583}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6EA4A4D2-E6E5-4BAC-BE64-B7404E45A583}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F4F46139-945F-4B48-97AB-4A12A7C91732}
+	EndGlobalSection
+EndGlobal
